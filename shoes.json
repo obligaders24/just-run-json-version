@@ -1,0 +1,102 @@
+{
+  "storeName": "Running Shoe Hub",
+  "categories": ["Training", "Racing", "Recovery", "Road", "Performance"],
+  "products": [
+    {
+      "id": 1,
+      "name": "Nike Pegasus 41",
+      "price": 12495.00,
+      "category": "Training",
+      "image": "AIR+ZOOM+PEGASUS+41.avif",
+      "description": "Responsive daily trainer built for long miles and consistent support."
+    },
+    {
+      "id": 2,
+      "name": "Adidas Adios Pro 4",
+      "price": 13500.00,
+      "category": "Racing",
+      "image": "Adizero_Adios_Pro_4_Shoes_Blue_JP6622_HM1.avif",
+      "description": "Lightweight marathon racer designed for speed and energy return."
+    },
+    {
+      "id": 3,
+      "name": "Asics Gel Nimbus 28",
+      "price": 8300.00,
+      "category": "Recovery",
+      "image": "asics gel nimbus28 cream.webp",
+      "description": "Cushioned comfort for easy recovery runs and casual training."
+    },
+    {
+      "id": 4,
+      "name": "Hoka Mach X3",
+      "price": 14395.00,
+      "category": "Road",
+      "image": "hoka mach x3 white.webp",
+      "description": "Versatile road shoe with fast cushioning and a responsive ride."
+    },
+    {
+      "id": 5,
+      "name": "Saucony Endorphin Speed 5",
+      "price": 11995.00,
+      "category": "Racing",
+      "image": "saucony endorphin speed 5 black orange.jpg",
+      "description": "Speed-focused shoe with snappy nylon plate for tempo sessions."
+    },
+    {
+      "id": 6,
+      "name": "Nike Invincible Run FK 3",
+      "price": 9895.00,
+      "category": "Training",
+      "image": "NIKE+ZOOMX+INVINCIBLE+RUN+FK+3.avif",
+      "description": "Soft, durable cushioning for everyday long runs and recovery."
+    },
+    {
+      "id": 7,
+      "name": "Adidas Ultraboost 5",
+      "price": 10000.00,
+      "category": "Training",
+      "image": "Ultraboost_5_Shoes_Black_ID8812_HM1.avif",
+      "description": "Comfortable cushioning for easy miles, walking, and recovery days."
+    },
+    {
+      "id": 8,
+      "name": "Puma Deviate Nitro Elite 3",
+      "price": 10395.00,
+      "category": "Performance",
+      "image": "Puma deviate nitro elite 3 orange.avif",
+      "description": "A premium racing shoe built for speed and efficient energy return."
+    },
+    {
+      "id": 9,
+      "name": "New Balance FuelCell Supercomp V3",
+      "price": 10395.00,
+      "category": "Performance",
+      "image": "new balance fuelcell supercomp v3 moise.webp",
+      "description": "Responsive race-day cushioning for fast training and road workouts."
+    },
+    {
+      "id": 10,
+      "name": "Asics Metaspeed Sky",
+      "price": 9800.00,
+      "category": "Racing",
+      "image": "asics metaspeed sky white.jpg.jpg",
+      "description": "Engineered for marathon speed with lightweight traction and cushion."
+    },
+    {
+      "id": 11,
+      "name": "Adidas Takumi Sen 11",
+      "price": 11295.00,
+      "category": "Performance",
+      "image": "Adizero_Takumi_Sen_11_Shoes_Turquoise_JQ2813_HM1.avif",
+      "description": "Lightweight racing spike-inspired shoe for tempo runs and short races."
+    },
+    {
+      "id": 12,
+      "name": "Nike Zoom Fly 6",
+      "price": 11095.00,
+      "category": "Road",
+      "image": "ZOOM+FLY+6.avif",
+      "description": "A stable, responsive road shoe made for fast training and long miles."
+    }
+  ]
+}
